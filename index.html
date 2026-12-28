@@ -1,0 +1,628 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>DORÉE — Brumes parfumées cheveux &amp; corps</title>
+  <meta name="description" content="Porte la lumière. Des brumes parfumées cheveux et corps aux sillages solaires et ambrés, présentées dans leur panier en osier signature." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- Top Navigation -->
+  <header class="site-header" id="siteHeader">
+    <div class="header-inner">
+      <a href="#top" class="brand-logo" aria-label="DORÉE Accueil">DORÉE</a>
+
+      <nav class="main-nav" aria-label="Navigation principale">
+        <a href="#composer">COLLECTION</a>
+        <a href="#senteurs">SENTEURS</a>
+        <a href="#rituels">RITUELS</a>
+        <a href="#coffret">COFFRET</a>
+        <a href="#avis">AVIS</a>
+      </nav>
+
+      <div class="header-actions">
+        <button type="button" class="nav-cart-btn" id="headerCartBtn" aria-label="Ouvrir le panier">
+          <span>PANIER</span>
+          <span class="nav-cart-count" id="headerCartCount">0</span>
+        </button>
+        <button type="button" class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Menu" aria-expanded="false">
+          <span></span><span></span>
+        </button>
+      </div>
+    </div>
+
+    <div class="mobile-drawer" id="mobileDrawer" aria-hidden="true">
+      <a href="#composer">COLLECTION</a>
+      <a href="#senteurs">SENTEURS</a>
+      <a href="#rituels">RITUELS</a>
+      <a href="#coffret">COFFRET</a>
+      <a href="#avis">AVIS</a>
+      <button type="button" class="mobile-drawer-cart" id="mobileCartBtn">VOIR MON PANIER</button>
+    </div>
+  </header>
+
+  <main id="top">
+
+    <!-- Section 1: Hero -->
+    <section class="hero" aria-label="Présentation DORÉE">
+      <div class="hero-media">
+        <img src="assets/hero.png" alt="Flacon de brume parfumée DORÉE baigné de lumière dorée" class="hero-img" />
+        <div class="hero-scrim" aria-hidden="true"></div>
+      </div>
+
+      <div class="hero-content container">
+        <p class="hero-eyebrow">BRUMES · CHEVEUX &amp; CORPS</p>
+        <h1 class="hero-title">
+          Porte la<br />
+          <em>lumière.</em>
+        </h1>
+        <p class="hero-subtitle">Brumes parfumées cheveux &amp; corps</p>
+        <a href="#composer" class="btn-pill btn-white hero-cta">DÉCOUVRIR LA COLLECTION</a>
+      </div>
+    </section>
+
+    <!-- Section 2: Interactive Basket Configurator -->
+    <section class="section composer-section" id="composer">
+      <div class="container">
+        <div class="section-heading centered reveal">
+          <p class="eyebrow">L'EXPÉRIENCE SUR-MESURE</p>
+          <h2 class="display-title">Compose ta golden hour</h2>
+          <p class="section-subtitle">
+            Choisis tes brumes pour remplir ton panier en osier signature. Dès 4 brumes, −15 % sont appliqués automatiquement.
+          </p>
+        </div>
+
+        <!-- Dynamic Toast Pill above basket -->
+        <div class="basket-toast-slot" aria-live="polite">
+          <div class="basket-toast" id="basketToast" role="status"></div>
+        </div>
+
+        <!-- 3-Column Interactive Stage -->
+        <div class="composer-stage reveal">
+          <!-- Left bottles -->
+          <div class="bottle-col bottle-col-left">
+            <article class="mini-card" data-product-id="miel">
+              <div class="mini-card-media" data-quickview="miel" title="Voir Miel Solaire">
+                <img src="assets/cutout-miel.png" alt="Brume Miel Solaire DORÉE" loading="lazy" />
+              </div>
+              <span class="badge-pill">BEST-SELLER</span>
+              <h3 class="mini-card-title">Miel Solaire</h3>
+              <p class="mini-card-notes">Miel · Fleur d'oranger · Ambre doux</p>
+              <div class="mini-card-footer">
+                <span class="mini-card-price">40 €</span>
+                <button type="button" class="add-circle-btn" data-toggle-basket="miel" aria-label="Ajouter Miel Solaire au panier">
+                  <svg class="icon-plus" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg>
+                  <svg class="icon-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg>
+                </button>
+              </div>
+              <button type="button" class="link-discover" data-quickview="miel">DÉCOUVRIR</button>
+            </article>
+
+            <article class="mini-card" data-product-id="ambre">
+              <div class="mini-card-media" data-quickview="ambre" title="Voir Ambre Brûlé">
+                <img src="assets/cutout-ambre.png" alt="Brume Ambre Brûlé DORÉE" loading="lazy" />
+              </div>
+              <h3 class="mini-card-title">Ambre Brûlé</h3>
+              <p class="mini-card-notes">Badiane · Cannelle · Résine ambrée</p>
+              <div class="mini-card-footer">
+                <span class="mini-card-price">40 €</span>
+                <button type="button" class="add-circle-btn" data-toggle-basket="ambre" aria-label="Ajouter Ambre Brûlé au panier">
+                  <svg class="icon-plus" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg>
+                  <svg class="icon-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg>
+                </button>
+              </div>
+              <button type="button" class="link-discover" data-quickview="ambre">DÉCOUVRIR</button>
+            </article>
+          </div>
+
+          <!-- Central Interactive Basket -->
+          <div class="basket-center">
+            <div class="basket-stage" id="basketStage" aria-label="Panier en osier interactif">
+              <!-- Soft ground shadow -->
+              <div class="basket-shadow" aria-hidden="true"></div>
+
+              <!-- Back layer basket image -->
+              <img src="assets/basket-cutout.png" alt="Panier tressé DORÉE" class="basket-img" draggable="false" />
+
+              <!-- Bottles placed inside the basket (clipped smoothly at the rim) -->
+              <div class="basket-interior-mask" id="basketBottlesLayer">
+                <button type="button" class="basket-bottle slot-0" data-slot-id="miel" title="Retirer Miel Solaire">
+                  <img src="assets/cutout-miel.png" alt="Miel Solaire dans le panier" />
+                </button>
+                <button type="button" class="basket-bottle slot-1" data-slot-id="caramel" title="Retirer Caramel Nu">
+                  <img src="assets/cutout-caramel.png" alt="Caramel Nu dans le panier" />
+                </button>
+                <button type="button" class="basket-bottle slot-2" data-slot-id="ambre" title="Retirer Ambre Brûlé">
+                  <img src="assets/cutout-ambre.png" alt="Ambre Brûlé dans le panier" />
+                </button>
+                <button type="button" class="basket-bottle slot-3" data-slot-id="cuivre" title="Retirer Cuivre Rosé">
+                  <img src="assets/cutout-cuivre.png" alt="Cuivre Rosé dans le panier" />
+                </button>
+              </div>
+
+              <!-- Subtle woven front-rim overlay so bottles feel tucked behind the weave -->
+              <div class="basket-front-lip" aria-hidden="true">
+                <img src="assets/basket-cutout.png" alt="" draggable="false" />
+              </div>
+            </div>
+
+            <div class="basket-meta">
+              <div class="basket-progress-dots" id="basketProgressDots" aria-hidden="true">
+                <span></span><span></span><span></span><span></span>
+              </div>
+              <p class="basket-status-text" id="basketStatusText">Clique sur « + » pour composer ton panier</p>
+              <button type="button" class="basket-fill-all" id="fillAllBtn">Remplir avec les 4 brumes</button>
+            </div>
+          </div>
+
+          <!-- Right bottles -->
+          <div class="bottle-col bottle-col-right">
+            <article class="mini-card" data-product-id="caramel">
+              <div class="mini-card-media" data-quickview="caramel" title="Voir Caramel Nu">
+                <img src="assets/cutout-caramel.png" alt="Brume Caramel Nu DORÉE" loading="lazy" />
+              </div>
+              <h3 class="mini-card-title">Caramel Nu</h3>
+              <p class="mini-card-notes">Amande · Caramel blond · Vanille</p>
+              <div class="mini-card-footer">
+                <span class="mini-card-price">40 €</span>
+                <button type="button" class="add-circle-btn" data-toggle-basket="caramel" aria-label="Ajouter Caramel Nu au panier">
+                  <svg class="icon-plus" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg>
+                  <svg class="icon-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg>
+                </button>
+              </div>
+              <button type="button" class="link-discover" data-quickview="caramel">DÉCOUVRIR</button>
+            </article>
+
+            <article class="mini-card" data-product-id="cuivre">
+              <div class="mini-card-media" data-quickview="cuivre" title="Voir Cuivre Rosé">
+                <img src="assets/cutout-cuivre.png" alt="Brume Cuivre Rosé DORÉE" loading="lazy" />
+              </div>
+              <h3 class="mini-card-title">Cuivre Rosé</h3>
+              <p class="mini-card-notes">Pêche mûre · Rose · Bois doré</p>
+              <div class="mini-card-footer">
+                <span class="mini-card-price">40 €</span>
+                <button type="button" class="add-circle-btn" data-toggle-basket="cuivre" aria-label="Ajouter Cuivre Rosé au panier">
+                  <svg class="icon-plus" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg>
+                  <svg class="icon-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg>
+                </button>
+              </div>
+              <button type="button" class="link-discover" data-quickview="cuivre">DÉCOUVRIR</button>
+            </article>
+          </div>
+        </div>
+
+        <!-- Selection Summary Panel: "Ta sélection" -->
+        <div class="selection-panel reveal" id="selectionPanel">
+          <div class="selection-card">
+            <div class="selection-card-head">
+              <h3>Ta sélection</h3>
+              <span class="selection-counter" id="selectionCounter">0 / 4 brumes</span>
+            </div>
+
+            <div class="selection-list" id="selectionList">
+              <!-- Populated by JS -->
+            </div>
+
+            <div class="selection-perk" id="selectionPerk">
+              <!-- Dynamic discount highlight row -->
+            </div>
+
+            <div class="selection-total-row">
+              <span>Total estimé</span>
+              <div class="selection-total-values">
+                <span class="price-struck" id="selectionOriginalTotal" hidden></span>
+                <strong id="selectionFinalTotal">0 €</strong>
+              </div>
+            </div>
+
+            <button type="button" class="btn-pill btn-taupe btn-validate" id="validateBasketBtn">
+              VALIDER MON PANIER
+            </button>
+          </div>
+
+          <div class="selection-visual">
+            <img src="assets/basket-lifestyle.png" alt="Les quatre brumes DORÉE réunies dans le panier en osier sur du lin crème" loading="lazy" />
+            <span class="visual-caption-pill">Panier en osier offert dès 4 brumes</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 3: Four Alternating 50/50 Product Feature Split Cards -->
+    <section class="features-section" id="senteurs" aria-label="Les quatre créations">
+
+      <!-- 1. Miel Solaire (Photo Left, Copy Right) -->
+      <article class="feature-split reveal">
+        <div class="feature-media">
+          <img src="assets/feature-miel.png" alt="Miel Solaire — miel doré et fleur d'oranger" loading="lazy" />
+        </div>
+        <div class="feature-content">
+          <div class="feature-inner">
+            <span class="eyebrow">CRÉATION 01 · BEST-SELLER</span>
+            <h2 class="feature-title">Miel<br /><em>Solaire</em></h2>
+            <p class="feature-desc">
+              Un rayon de soleil sur une peau nue encore dorée. Le miel liquide, la fleur d'oranger fraîche. Miel Solaire est enveloppant, lumineux et délicatement sucré, un sillage d'été infini.
+            </p>
+            <div class="notes-grid">
+              <div class="note-item">
+                <span class="note-label">TÊTE</span>
+                <span class="note-value">Fleur d'oranger</span>
+              </div>
+              <div class="note-item">
+                <span class="note-label">CŒUR</span>
+                <span class="note-value">Miel doré</span>
+              </div>
+              <div class="note-item">
+                <span class="note-label">FOND</span>
+                <span class="note-value">Ambre doux</span>
+              </div>
+            </div>
+            <div class="feature-buy-row">
+              <div class="feature-price-block">
+                <span class="feature-price">40 €</span>
+                <span class="feature-volume">50 ml · Cheveux &amp; corps</span>
+              </div>
+              <button type="button" class="btn-pill btn-taupe" data-add-cart="miel">AJOUTER AU PANIER</button>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <!-- 2. Caramel Nu (Copy Left, Photo Right) -->
+      <article class="feature-split is-reversed reveal">
+        <div class="feature-media">
+          <img src="assets/feature-caramel.png" alt="Caramel Nu — caramel fondu et gousses de vanille" loading="lazy" />
+        </div>
+        <div class="feature-content">
+          <div class="feature-inner">
+            <span class="eyebrow">CRÉATION 02 · GOURMAND</span>
+            <h2 class="feature-title">Caramel<br /><em>Nu</em></h2>
+            <p class="feature-desc">
+              Une douceur ambrée qui fond lentement au contact de la peau. Le caramel blond, la gousse de vanille de Madagascar. Caramel Nu est sensuel, réconfortant et aérien, sans jamais alourdir.
+            </p>
+            <div class="notes-grid">
+              <div class="note-item">
+                <span class="note-label">TÊTE</span>
+                <span class="note-value">Amande douce</span>
+              </div>
+              <div class="note-item">
+                <span class="note-label">CŒUR</span>
+                <span class="note-value">Caramel blond</span>
+              </div>
+              <div class="note-item">
+                <span class="note-label">FOND</span>
+                <span class="note-value">Vanille &amp; musc</span>
+              </div>
+            </div>
+            <div class="feature-buy-row">
+              <div class="feature-price-block">
+                <span class="feature-price">40 €</span>
+                <span class="feature-volume">50 ml · Cheveux &amp; corps</span>
+              </div>
+              <button type="button" class="btn-pill btn-taupe" data-add-cart="caramel">AJOUTER AU PANIER</button>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <!-- 3. Ambre Brûlé (Photo Left, Copy Right) -->
+      <article class="feature-split reveal">
+        <div class="feature-media">
+          <img src="assets/feature-ambre.png" alt="Ambre Brûlé — résine d'ambre, cannelle et badiane" loading="lazy" />
+        </div>
+        <div class="feature-content">
+          <div class="feature-inner">
+            <span class="eyebrow">CRÉATION 03 · INTENSE</span>
+            <h2 class="feature-title">Ambre<br /><em>Brûlé</em></h2>
+            <p class="feature-desc">
+              La chaleur d'un crépuscule épicé sur la pierre tiède. La résine d'ambre dorée, la cannelle roulée, la badiane. Ambre Brûlé est intense, magnétique et mystérieux, taillé pour les soirs d'or.
+            </p>
+            <div class="notes-grid">
+              <div class="note-item">
+                <span class="note-label">TÊTE</span>
+                <span class="note-value">Badiane</span>
+              </div>
+              <div class="note-item">
+                <span class="note-label">CŒUR</span>
+                <span class="note-value">Cannelle</span>
+              </div>
+              <div class="note-item">
+                <span class="note-label">FOND</span>
+                <span class="note-value">Résine ambrée</span>
+              </div>
+            </div>
+            <div class="feature-buy-row">
+              <div class="feature-price-block">
+                <span class="feature-price">40 €</span>
+                <span class="feature-volume">50 ml · Cheveux &amp; corps</span>
+              </div>
+              <button type="button" class="btn-pill btn-taupe" data-add-cart="ambre">AJOUTER AU PANIER</button>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <!-- 4. Cuivre Rosé (Copy Left, Photo Right) -->
+      <article class="feature-split is-reversed reveal">
+        <div class="feature-media">
+          <img src="assets/feature-cuivre.png" alt="Cuivre Rosé — pêche mûre et pétales de rose" loading="lazy" />
+        </div>
+        <div class="feature-content">
+          <div class="feature-inner">
+            <span class="eyebrow">CRÉATION 04 · LUMINEUX</span>
+            <h2 class="feature-title">Cuivre<br /><em>Rosé</em></h2>
+            <p class="feature-desc">
+              Un élixir de rose sur une peau encore tiède. L'ambre doré, la pêche mûre. Cuivre Rosé est lumineux, fruité et poudré en même temps, un sillage de fin de soirée d'été.
+            </p>
+            <div class="notes-grid">
+              <div class="note-item">
+                <span class="note-label">TÊTE</span>
+                <span class="note-value">Pêche</span>
+              </div>
+              <div class="note-item">
+                <span class="note-label">CŒUR</span>
+                <span class="note-value">Rose</span>
+              </div>
+              <div class="note-item">
+                <span class="note-label">FOND</span>
+                <span class="note-value">Bois doré</span>
+              </div>
+            </div>
+            <div class="feature-buy-row">
+              <div class="feature-price-block">
+                <span class="feature-price">40 €</span>
+                <span class="feature-volume">50 ml · Cheveux &amp; corps</span>
+              </div>
+              <button type="button" class="btn-pill btn-taupe" data-add-cart="cuivre">AJOUTER AU PANIER</button>
+            </div>
+          </div>
+        </div>
+      </article>
+
+    </section>
+
+    <!-- Section 4: Editorial Ritual Gallery -->
+    <section class="section ritual-section" id="rituels">
+      <div class="container">
+        <div class="section-heading reveal">
+          <p class="eyebrow">LE RITUEL DORÉE</p>
+          <h2 class="display-title">
+            Cheveux, nuque, épaules.<br />
+            <em>Trois gestes de lumière.</em>
+          </h2>
+        </div>
+
+        <div class="ritual-grid reveal">
+          <figure class="ritual-photo ritual-wide">
+            <img src="assets/ritual-neck.png" alt="Femme vaporisant une brume DORÉE sur sa nuque au soleil couchant" loading="lazy" />
+            <figcaption class="ritual-tag">01 · La nuque &amp; les épaules</figcaption>
+          </figure>
+          <figure class="ritual-photo ritual-narrow">
+            <img src="assets/ritual-hair.png" alt="Les quatre brumes DORÉE alignées dans leur écrin en chêne clair et lin naturel" loading="lazy" />
+            <figcaption class="ritual-tag">02 · Quatre sillages à superposer</figcaption>
+          </figure>
+        </div>
+
+        <div class="ritual-steps reveal">
+          <div class="ritual-step">
+            <span class="step-num">01</span>
+            <h3>Vaporiser à 20 cm</h3>
+            <p>Une micro-brume aérienne qui se dépose sans mouiller ni marquer les textiles clairs.</p>
+          </div>
+          <div class="ritual-step">
+            <span class="step-num">02</span>
+            <h3>Laisser la lumière sécher</h3>
+            <p>Formulée sans alcool agressif, elle laisse un voile satiné et respecte la fibre capillaire.</p>
+          </div>
+          <div class="ritual-step">
+            <span class="step-num">03</span>
+            <h3>Superposer deux brumes</h3>
+            <p>Associe Miel Solaire et Ambre Brûlé pour créer un sillage unique qui évolue jusqu'au soir.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 5: Gift Set Feature "Coffret Golden Hour" -->
+    <section class="section coffret-section" id="coffret">
+      <div class="container">
+        <div class="coffret-card reveal">
+          <div class="coffret-media">
+            <img src="assets/coffret.png" alt="Coffret en bois clair DORÉE contenant les quatre brumes parfumées" loading="lazy" />
+          </div>
+          <div class="coffret-content">
+            <p class="eyebrow">ÉDITION LIMITÉE</p>
+            <h2 class="display-title">Coffret<br /><em>Golden Hour</em></h2>
+            <p class="coffret-desc">
+              Nos quatre créations solaires réunies dans un écrin en chêne clair tapissé de lin naturel. Un objet pensé pour rester exposé sur ta coiffeuse — idéal à offrir ou à s'offrir.
+            </p>
+            <div class="notes-grid coffret-specs">
+              <div class="note-item">
+                <span class="note-label">FORMAT</span>
+                <span class="note-value">4 × 50 ml</span>
+              </div>
+              <div class="note-item">
+                <span class="note-label">ÉCRIN</span>
+                <span class="note-value">Chêne &amp; lin</span>
+              </div>
+              <div class="note-item">
+                <span class="note-label">PRIVILÈGE</span>
+                <span class="note-value">−24 € offerts</span>
+              </div>
+            </div>
+            <div class="feature-buy-row">
+              <div class="feature-price-block">
+                <div class="coffret-price-line">
+                  <span class="feature-price">136 €</span>
+                  <span class="price-struck">160 €</span>
+                </div>
+                <span class="feature-volume">Livraison offerte incluse</span>
+              </div>
+              <button type="button" class="btn-pill btn-taupe" data-add-cart="coffret">AJOUTER AU PANIER</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 6: Subtle Promises & Reviews Strip -->
+    <section class="section reviews-section" id="avis">
+      <div class="container">
+        <div class="reviews-grid reveal">
+          <article class="review-col">
+            <div class="review-stars" aria-label="5 étoiles sur 5">★★★★★</div>
+            <p class="review-quote">« Le flacon est sublime et Miel Solaire tient toute la journée dans mes cheveux sans les dessécher. »</p>
+            <p class="review-author">Camille L. — Miel Solaire</p>
+          </article>
+          <article class="review-col">
+            <div class="review-stars" aria-label="5 étoiles sur 5">★★★★★</div>
+            <p class="review-quote">« On m'arrête littéralement dans la rue pour me demander mon parfum. Cuivre Rosé est devenu ma signature. »</p>
+            <p class="review-author">Inès B. — Cuivre Rosé</p>
+          </article>
+          <article class="review-col">
+            <div class="review-stars" aria-label="5 étoiles sur 5">★★★★★</div>
+            <p class="review-quote">« J'ai offert le Coffret Golden Hour : le packaging bois et lin rivalise avec les grandes maisons parisiennes. »</p>
+            <p class="review-author">Léa M. — Coffret Golden Hour</p>
+          </article>
+        </div>
+
+        <div class="guarantees-strip reveal">
+          <div class="guarantee-item">
+            <strong>Formule douce</strong>
+            <span>Adaptée cheveux &amp; corps</span>
+          </div>
+          <div class="guarantee-divider" aria-hidden="true"></div>
+          <div class="guarantee-item">
+            <strong>Livraison offerte</strong>
+            <span>Dès 75 € d'achat en France</span>
+          </div>
+          <div class="guarantee-divider" aria-hidden="true"></div>
+          <div class="guarantee-item">
+            <strong>Note moyenne 4,9 / 5</strong>
+            <span>Sur plus de 280 clientes</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 7: Orange Newsletter / Promo Banner -->
+    <section class="section banner-section">
+      <div class="container">
+        <div class="promo-banner reveal">
+          <h2 class="promo-title">−10 % sur ta première brume</h2>
+          <p class="promo-subtitle">
+            Rejoins le cercle DORÉE pour recevoir ton code de bienvenue et découvrir nos prochaines éditions solaires.
+          </p>
+          <form class="promo-form" id="promoForm">
+            <input type="email" id="promoEmail" placeholder="ton@email.fr" required aria-label="Adresse e-mail" />
+            <button type="submit" class="btn-pill btn-white promo-submit">RECEVOIR MON CODE</button>
+          </form>
+          <p class="promo-feedback" id="promoFeedback" aria-live="polite"></p>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Minimalist Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <span class="brand-logo footer-logo">DORÉE</span>
+          <p>Brumes parfumées cheveux &amp; corps pensées comme des objets de lumière.</p>
+        </div>
+        <div class="footer-links">
+          <div class="footer-col">
+            <h4>MAISON</h4>
+            <a href="#composer">Collection</a>
+            <a href="#senteurs">Nos senteurs</a>
+            <a href="#rituels">Rituels</a>
+            <a href="#coffret">Coffret</a>
+          </div>
+          <div class="footer-col">
+            <h4>SERVICE</h4>
+            <a href="#avis">Avis clientes</a>
+            <a href="#composer">Panier sur-mesure</a>
+            <a href="#promoForm">Offre bienvenue</a>
+          </div>
+          <div class="footer-col">
+            <h4>CONTACT</h4>
+            <a href="mailto:bonjour@doree-maison.fr">bonjour@doree-maison.fr</a>
+            <span>Paris · France</span>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2026 DORÉE — Tous droits réservés.</span>
+        <span>Concept éditorial &amp; démonstration interactive</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Persistent Floating Mini Basket Button (Bottom-Right) -->
+  <button type="button" class="floating-basket-btn" id="floatingBasketBtn" aria-label="Ouvrir mon panier">
+    <svg viewBox="0 0 36 32" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+      <path d="M5 13H31L27.5 27C27.1 28.4 25.8 29.4 24.3 29.4H11.7C10.2 29.4 8.9 28.4 8.5 27L5 13Z" stroke="#6E5541" stroke-width="1.8" fill="#E9CFA8"/>
+      <path d="M11 13C11 7.8 14.1 4.5 18 4.5C21.9 4.5 25 7.8 25 13" stroke="#6E5541" stroke-width="1.8" stroke-linecap="round"/>
+      <path d="M6.8 18.2H29.2M8.2 23.2H27.8M13.5 13L14.5 29M22.5 13L21.5 29" stroke="#B68B5B" stroke-width="1.3" stroke-linecap="round"/>
+    </svg>
+    <span class="floating-badge" id="floatingCartCount">0</span>
+  </button>
+
+  <!-- Slide-over Cart Drawer -->
+  <div class="overlay-backdrop" id="cartBackdrop" aria-hidden="true"></div>
+  <aside class="cart-drawer" id="cartDrawer" aria-label="Votre panier" aria-hidden="true">
+    <div class="drawer-header">
+      <h3>Mon panier</h3>
+      <button type="button" class="drawer-close" id="closeCartBtn" aria-label="Fermer le panier">&times;</button>
+    </div>
+
+    <div class="shipping-bar-wrap">
+      <p class="shipping-text" id="shippingText">Plus que <strong>75 €</strong> pour la livraison offerte.</p>
+      <div class="shipping-track"><div class="shipping-fill" id="shippingFill"></div></div>
+    </div>
+
+    <div class="drawer-body" id="drawerCartItems">
+      <!-- Populated dynamically -->
+    </div>
+
+    <div class="drawer-footer">
+      <form class="drawer-promo" id="drawerPromoForm">
+        <input type="text" id="drawerPromoInput" placeholder="Code promo (ex: GOLDEN10)" aria-label="Code promo" />
+        <button type="submit">APPLIQUER</button>
+      </form>
+      <p class="drawer-promo-msg" id="drawerPromoMsg"></p>
+
+      <div class="drawer-summary">
+        <div class="sum-line"><span>Sous-total</span><span id="cartSubtotal">0 €</span></div>
+        <div class="sum-line sum-discount" id="cartBundleRow" hidden><span>Privilège 4 brumes (−15 %)</span><span id="cartBundleDiscount">−0 €</span></div>
+        <div class="sum-line sum-discount" id="cartPromoRow" hidden><span>Code GOLDEN10 (−10 %)</span><span id="cartPromoDiscount">−0 €</span></div>
+        <div class="sum-line"><span>Livraison</span><span id="cartShipping">Offerte</span></div>
+        <div class="sum-line sum-total"><span>Total</span><strong id="cartTotal">0 €</strong></div>
+      </div>
+
+      <button type="button" class="btn-pill btn-taupe btn-checkout" id="checkoutBtn">
+        FINALISER LA COMMANDE
+      </button>
+    </div>
+  </aside>
+
+  <!-- Product Quick-View Modal -->
+  <div class="overlay-backdrop" id="modalBackdrop" aria-hidden="true"></div>
+  <div class="quickview-modal" id="quickviewModal" role="dialog" aria-modal="true" aria-hidden="true" aria-labelledby="qvTitle">
+    <button type="button" class="modal-close" id="closeQuickviewBtn" aria-label="Fermer">&times;</button>
+    <div class="qv-grid" id="quickviewContent"></div>
+  </div>
+
+  <!-- Global Notification Toast (for actions outside the configurator) -->
+  <div class="global-toast" id="globalToast" role="status" aria-live="polite"></div>
+
+  <script src="app.js"></script>
+</body>
+</html>
